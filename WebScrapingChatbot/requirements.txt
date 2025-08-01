@@ -1,0 +1,34 @@
+# Web server
+Flask
+flask-cors
+
+# Web crawling
+playwright
+nest_asyncio  # needed when using asyncio in notebooks or Flask + Playwright
+
+# Vector database
+chromadb
+
+# Environment variable loading
+python-dotenv
+
+# Embeddings & Rerankers
+sentence-transformers
+scikit-learn  # required by sentence-transformers and BM25
+rank_bm25     # BM25 sparse retriever
+
+# Tokenization
+tiktoken
+
+# URL & Text preprocessing
+tldextract
+
+# LangChain
+langchain>=0.1.17
+langchain-community
+
+# Optional Transformers for custom model integration
+transformers
+
+# Groq LLM
+groq
